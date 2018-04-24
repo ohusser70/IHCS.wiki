@@ -3,4 +3,4 @@ on peut faire un tirage aléatoire. Ce tirage aléatoire, selon la force de chac
 
 Si l'équipe 1 est plus forte que l'équipe 2, sa probabilité de victoire sera supérieure à 50%, à l'inverse, si elle est plus faible, sa probabilité de victoire sera inférieure à 50%. Les probabilités étant toujours entre 0% et 100% on choisira une fonction mathématique qui a une forme EN '## s' par exemple, une fonction sigmoïde (1/(1+exp(-x)) ou tanh:
 
-![Sigmoïde](https://goo.gl/images/hkhT11)
+![Sigmoïde](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Sigmoid-function.svg/500px-Sigmoid-function.svg.png)
